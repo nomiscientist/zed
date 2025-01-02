@@ -27,9 +27,10 @@ DerivedData/
 .pytest_cache
 .venv
 .blob_store
-.vscode
 .wrangler
 .flatpak-builder
 
 # Don't commit any secrets to the repo.
 .env.secret.toml
+config.bat
+node_modules
